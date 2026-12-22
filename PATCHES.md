@@ -74,3 +74,9 @@ around you under it. rotty, the runtime written for Ondřej's rot.js games
   PATCHES.md, the licences).
 - `asciiverse/record-preview.sh`: the 100x30 catalog preview, with hub's
   castrec.py.
+- Windows ARM64 (aarch64-pc-windows-gnu) since v20210511-av.5: cross-built on Linux
+  with llvm-mingw 20261202 (pinned), beside the x64 MinGW-w64 build; no
+  code change.
+- macOS archives in v20210511-av.5 are carried over unchanged from v20210511-av.4 (Mac
+  runners oversubscribed; no Mac-side change). The workflow's macos-carry
+  job downloads them; the real macos job is kept, switched off.
